@@ -16,6 +16,7 @@ next-env.d.ts
 # within minutes. .env.example carries the shape, never values.
 .env
 .env.local
+.env.*
 .env.*.local
 !.env.example
 

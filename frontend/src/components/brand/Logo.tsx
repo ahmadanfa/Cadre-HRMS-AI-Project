@@ -48,7 +48,7 @@ export function Logo({
       {showWordmark && (
         <div className="flex flex-col leading-none">
           <span className="font-display text-[19px] font-extrabold tracking-[-0.03em] text-content-primary">
-            AI-HRMS
+            Cadre
           </span>
           <span className="mt-0.5 text-[9px] font-semibold uppercase tracking-[0.14em] text-content-tertiary">
             People Operations

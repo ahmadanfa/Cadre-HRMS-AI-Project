@@ -20,7 +20,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: { default: 'AI-HRMS', template: '%s · AI-HRMS' },
+  title: { default: 'Cadre', template: '%s · Cadre' },
   description: 'AI-assisted human resource management.',
 };
 

@@ -21,7 +21,7 @@ export default function SignupPage() {
         <div className="relative flex items-center gap-3">
           <LogoMark className="h-9 w-9 text-white" />
           <span className="font-display text-[22px] font-extrabold tracking-[-0.03em] text-white">
-            AI-HRMS
+            Cadre
           </span>
         </div>
 
